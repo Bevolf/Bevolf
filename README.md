@@ -9,6 +9,11 @@
 ![Synology](https://img.shields.io/badge/Synology-B5B5B6?style=for-the-badge&logo=synology&logoColor=black)
 ![AWTRIX](https://img.shields.io/badge/AWTRIX%20NG-222222?style=for-the-badge)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bevolf/Bevolf/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Bevolf/Bevolf/output/snake.svg" alt="Contribution Snake" />
+</picture>
+
 </div>
 
 ## 🚀 Meine Projekte
@@ -26,10 +31,5 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=Bevolf&show_icons=true&theme=tokyonight&locale=de" alt="GitHub Stats" />
 <img src="https://streak-stats.demolab.com?user=Bevolf&theme=tokyonight&locale=de" alt="Streak" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bevolf/Bevolf/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Bevolf/Bevolf/output/snake.svg" alt="Contribution Snake" />
-</picture>
 
 </div>
