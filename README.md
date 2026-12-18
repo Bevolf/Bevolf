@@ -9,6 +9,8 @@
 ![Synology](https://img.shields.io/badge/Synology-2F353B?style=for-the-badge&logo=synology&logoColor=4EA1FF)
 ![AWTRIX](https://img.shields.io/badge/AWTRIX%20NG-2F353B?style=for-the-badge)
 
+<img src="https://github-profile-trophy-umber-nine.vercel.app/?username=Bevolf&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub Trophäen" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bevolf/Bevolf/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Bevolf/Bevolf/output/snake.svg" alt="Contribution Snake" />
@@ -36,14 +38,6 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=Bevolf&show_icons=true&bg_color=2f353b&title_color=4ea1ff&text_color=d0d7de&icon_color=4ea1ff&border_color=3d444d&ring_color=4ea1ff&locale=de" alt="GitHub Stats" />
 <img src="https://streak-stats.demolab.com?user=Bevolf&background=2f353b&border=3d444d&stroke=3d444d&ring=4ea1ff&fire=4ea1ff&currStreakNum=d0d7de&sideNums=d0d7de&currStreakLabel=4ea1ff&sideLabels=4ea1ff&dates=8b949e&locale=de" alt="Streak" />
-
-</div>
-
-## 🏆 Trophäen
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Bevolf&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub Trophäen" />
 
 </div>
 
