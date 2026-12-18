@@ -41,3 +41,9 @@
 <img src="https://github-profile-trophy.vercel.app/?username=Bevolf&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub Trophäen" />
 
 </div>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=Bevolf&label=PROFIL-BESUCHER&color=4ea1ff&style=for-the-badge" alt="Profil-Besucher" />
+
+</div>
