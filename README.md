@@ -33,3 +33,11 @@
 <img src="https://streak-stats.demolab.com?user=Bevolf&background=2f353b&border=3d444d&stroke=3d444d&ring=4ea1ff&fire=4ea1ff&currStreakNum=d0d7de&sideNums=d0d7de&currStreakLabel=4ea1ff&sideLabels=4ea1ff&dates=8b949e&locale=de" alt="Streak" />
 
 </div>
+
+## 🏆 Trophäen
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Bevolf&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="GitHub Trophäen" />
+
+</div>
