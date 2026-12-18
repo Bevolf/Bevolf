@@ -14,6 +14,11 @@
   <img src="https://raw.githubusercontent.com/Bevolf/Bevolf/output/snake.svg" alt="Contribution Snake" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bevolf/Bevolf/pacman-output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Bevolf/Bevolf/pacman-output/pacman-contribution-graph.svg" alt="Pac-Man Contribution Graph" />
+</picture>
+
 </div>
 
 ## 🚀 Meine Projekte
